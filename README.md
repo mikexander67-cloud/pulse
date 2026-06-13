@@ -5,8 +5,8 @@ funnels, customers, and acquisition channels — so a team always knows the next
 
 > Designed & built by **Michael Ojiemeke** with Claude Code. Next.js 16 · React 19 · TypeScript · Recharts · Tailwind v4.
 
-**🔗 Live demo:** _added after deploy_
-**💻 Source:** _this repo_
+**🔗 Live demo:** https://pulse-two-rosy-89.vercel.app
+**💻 Source:** https://github.com/mikexander67-cloud/pulse
 
 ---
 
